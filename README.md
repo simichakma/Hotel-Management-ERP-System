@@ -128,6 +128,3 @@ Guest (new / existing) ─► Check-in ─► Hotel Bill (room + services)
               Bed Transfer ◄──── Guest stay ────► Due Collection (single / FIFO)
                                           │
                                    Reports & History
-```
-din20424)
-- Email: mttajuddin01@gmail.com
