@@ -38,6 +38,7 @@ class TransactionGroupes(models.Model):
     status = models.IntegerField()
     added_at = models.DateTimeField()
     updated_at = models.DateTimeField(blank=True, null=True)
+    tran_id_prefix = models.CharField(max_length=255, null=True, blank=True)
 
     class Meta:
         managed = False
